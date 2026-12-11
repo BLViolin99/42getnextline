@@ -6,10 +6,13 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 13:03:20 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/10 13:33:31 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/11 12:57:16 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
 
-char	*nextstr(char *line);
+char	*nextstr(int fd)
+{
+	
+}
