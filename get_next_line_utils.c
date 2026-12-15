@@ -12,7 +12,11 @@
 
 #include "get_next_line.h"
 
-char	*nextstr(int fd)
+char	*nextstr(int fd, BUFFER_SIZE)
 {
+	static char	*stash;
+	char		*tmp;
+
+	read(fd, tmp, BUFFER_SIZE)
 	
 }
