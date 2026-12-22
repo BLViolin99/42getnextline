@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 17:11:53 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/22 10:31:29 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/22 16:38:20 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
 # include <stdlib.h>
 
 # ifndef BUFFER_SIZE
-#  define BUFFER_SIZE 60
+#  define BUFFER_SIZE 4096
 # endif
 
 char	*get_next_line(int fd);
