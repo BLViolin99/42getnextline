@@ -6,14 +6,13 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 12:55:24 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/11 13:10:59 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/22 10:25:37 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 //TESTER for get_next_file.c
-#include <fcntl.h>
-#include <stdio.h>
 #include "get_next_line.h"
+#include <stdio.h>
 
 int	main(void)
 {
@@ -26,9 +25,11 @@ int	main(void)
 	line = get_next_line(fd);
 	while (line)
 	{
-		print("[%d] : %s\n", count, line);
+		printf("[%d] : %s", count, line);
+		count++;
+		free(line);
 		line = get_next_line(fd);
 	}
-	close(fd)
+	close(fd);
 	return (0);
 }
