@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 13:03:20 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/22 10:30:39 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/22 15:36:37 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ char	*myjoin(char *stash, char const *buffr)
 	size_t	len1;
 	size_t	j;
 	char	*joind;
-	
+
 	joind = malloc(sizeof(char) * (ft_strlen(stash) + ft_strlen(buffr) + 1));
 	if (!joind)
 	{

@@ -6,23 +6,23 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 17:10:51 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/22 10:25:40 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/22 15:36:06 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
 
-static char *free_both(char *a, char *b)
+static char	*free_both(char *a, char *b)
 {
 	free(a);
 	free(b);
 	return (NULL);
 }
 
-static char *read_stash(int fd, char *stash)
+static char	*read_stash(int fd, char *stash)
 {
-	char *buffr;
-	ssize_t bytes_read;
+	char	*buffr;
+	ssize_t	bytes_read;
 
 	buffr = malloc(sizeof(char) * (BUFFER_SIZE + 1));
 	if (!buffr)
@@ -42,9 +42,9 @@ static char *read_stash(int fd, char *stash)
 	return (stash);
 }
 
-static char *get_line(const char *stash)
+static char	*get_line(const char *stash)
 {
-	size_t i;
+	size_t	i;
 
 	if (!stash || !stash[0])
 		return (NULL);
@@ -53,13 +53,13 @@ static char *get_line(const char *stash)
 		i++;
 	if (stash[i] == '\n')
 		i++;
-	return ft_substr(stash, 0, i);
+	return (ft_substr(stash, 0, i));
 }
 
-static char *leftover(char *stash)
+static char	*leftover(char *stash)
 {
-	size_t i;
-	char *new_stash;
+	size_t	i;
+	char	*new_stash;
 
 	i = 0;
 	while (stash[i] && stash[i] != '\n')
@@ -85,4 +85,3 @@ char	*get_next_line(int fd)
 	stash = leftover(stash);
 	return (line);
 }
-
