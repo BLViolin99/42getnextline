@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 12:55:24 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/22 15:33:01 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/22 16:11:03 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int	main(void)
 	int		count;
 
 	count = 0;
-	fd = open("test3.txt", O_RDONLY);
+	fd = open("test.txt", O_RDONLY);
 	printf("fd: %d\n", fd);
 	line = get_next_line(fd);
 	if (!line)
