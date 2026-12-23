@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 17:10:51 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/22 15:36:06 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/23 14:20:09 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -82,6 +82,8 @@ char	*get_next_line(int fd)
 	if (!stash)
 		return (NULL);
 	line = get_line(stash);
+	if (!line)
+		return (NULL);
 	stash = leftover(stash);
 	return (line);
 }
