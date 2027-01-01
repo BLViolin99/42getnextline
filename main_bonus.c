@@ -1,4 +1,4 @@
-// TESTER for get_next_line_bonus.c
+// TESTER for get_next_line_bonus.c - RENAME the 4 files if necessary
 #include <stdio.h>
 
 #include "get_next_line_bonus.h"
@@ -7,7 +7,7 @@
 
 static int	open_files(int fd[FD_COUNT])
 {
-	const char	*name[FD_COUNT] = {"test6.txt", "get_next_line.h", "get_next_line_bonus.c", "file1.txt"};
+	const char	*name[FD_COUNT] = {"file1.txt", "file2.txt", "bonus_main.c", "file3.txt"};
 	int			i;
 
 	i = 0;
