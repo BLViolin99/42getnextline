@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 17:11:53 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/22 16:38:20 by blarson          ###   ########.fr       */
+/*   Updated: 2027/01/01 08:12:33 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 # define GET_NEXT_LINE_H
 
 # include <fcntl.h>
-# include <unistd.h>
 # include <unistd.h>
 # include <stdlib.h>
 

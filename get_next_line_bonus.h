@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 14:09:21 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/23 14:35:54 by blarson          ###   ########.fr       */
+/*   Updated: 2027/01/01 08:13:53 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,13 @@
 
 # include <fcntl.h>
 # include <unistd.h>
-# include <unistd.h>
 # include <stdlib.h>
-# include <limits.h>
 
 # ifndef BUFFER_SIZE
 #  define BUFFER_SIZE 4096
-#  define MAX_FD 1024
 # endif
+
+#  define MAX_FD 1024
 
 char	*get_next_line(int fd);
 char	*myjoin(char *stash, const char *buffr);

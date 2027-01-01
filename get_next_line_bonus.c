@@ -6,12 +6,11 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 14:08:43 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/23 14:36:14 by blarson          ###   ########.fr       */
+/*   Updated: 2027/01/01 08:14:15 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line_bonus.h"
-#include <limits.h>
 
 static char	*free_both(char *a, char *b)
 {
@@ -80,7 +79,7 @@ char	*get_next_line(int fd)
 	if (fd < 0 || BUFFER_SIZE <= 0 || fd >= MAX_FD)
 		return (NULL);
 	stash[fd] = read_stash(fd, stash[fd]);
-	if (!stash)
+	if (!stash[fd])
 		return (NULL);
 	line = get_line(stash[fd]);
 	if (!line)

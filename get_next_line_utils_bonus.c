@@ -6,11 +6,11 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 14:22:03 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/23 14:22:09 by blarson          ###   ########.fr       */
+/*   Updated: 2027/01/01 08:11:50 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "get_next_line.h"
+#include "get_next_line_bonus.h"
 
 size_t	ft_strlen(const char *str)
 {
